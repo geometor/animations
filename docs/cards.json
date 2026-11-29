@@ -1,0 +1,28 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "constructions",
+    "repo_name": "constructions",
+    "title": "Geometric Animations",
+    "base_url": "https://geometor.github.io/constructions",
+    "github_url": "https://github.com/geometor/constructions",
+    "emblem": "https://geometor.github.io/constructions/_static/medallion.svg"
+  },
+  "cards": {
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Geometric Animations",
+      "url": "https://geometor.github.io/constructions/",
+      "description": "geometor/animations is the dynamic construction and animation studio of the interconnected GEOMETOR semantic digital archive. It documents systematic compass-and-straightedge constructions and proportional systems exploring unique golden…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/constructions/_static/medallion.svg",
+      "image": "https://geometor.github.io/constructions/_static/medallion.svg",
+      "image_alt": "Geometric Animations Medallion"
+    }
+  },
+  "labels": {}
+}
