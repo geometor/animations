@@ -2,3 +2,4 @@ node_modules
 timecut
 tags
 .venv/
+docsrc/_static/social/*.png.sha
