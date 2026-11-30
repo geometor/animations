@@ -17,6 +17,7 @@
       "type": "project",
       "title": "Geometric Animations",
       "url": "https://geometor.github.io/constructions/",
+      "kicker": "GEOMETOR • constructions",
       "description": "geometor/animations is the dynamic construction and animation studio of the interconnected GEOMETOR semantic digital archive. It documents systematic compass-and-straightedge constructions and proportional systems exploring unique golden…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/constructions/_static/medallion.svg",
