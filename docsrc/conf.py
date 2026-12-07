@@ -12,16 +12,19 @@ version = "0.1.0"
 org = "geometor"
 org_name = "GEOMETOR"
 
-repo = "constructions"
-repo_name = "constructions"
+repo = "animations"
+repo_name = "animations"
 
 setup_globals(org, org_name, repo, repo_name)
-site_title = "Geometric Constructions"
+site_title = "Geometric Animations"
 project = site_title
 html_title = f"{site_title} • {org_name}"
 
 if "autoapi.extension" in extensions:
     extensions.remove("autoapi.extension")
+
+intersphinx_mapping.pop("python", None)
+intersphinx_mapping.pop("sympy", None)
 
 html_theme = "foundation"
 html_static_path = ["_static"]
